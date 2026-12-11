@@ -9,18 +9,18 @@ order: 15
 
 Предусмотрены три варианта проверки:
 
-* Ручная проверка - ответ проверяется преподавателем вручную.
-* Точное совпадение - текст ответа студента совпадает с одним из вариантов преподавателя.
-* Диапазон - автоматический ответ с указанием правильного интервала значений.
+- Ручная проверка - ответ проверяется преподавателем вручную.
+- Точное совпадение - текст ответа студента совпадает с одним из вариантов преподавателя.
+- Диапазон - автоматический ответ с указанием правильного интервала значений.
 
 Для использования новой возможности на странице конструктора тестов:
 
-1\. В типе вопроса “Свободный ответ” выберете необходимый режим проверки. На данный момент установлена “Ручная проверка”.
+1\. В типе вопроса “Свободный ответ” выберите необходимый режим проверки. На данный момент установлена “Ручная проверка”.
 
-![](https://lh6.googleusercontent.com/0KvDNnYZb-ym8H41YdMBYtnM1YmDyfgQhIcfcKNhV15ITFEIWVsYHjlyjtniD\_67z\_pbToORkt6i8fn0bhTOfMze2gWFeCtAi0AX8E7kIcPpmpF0-0dZ8mbT4Mc7aGHun5inp\_g-)
+![](https://lh6.googleusercontent.com/0KvDNnYZb-ym8H41YdMBYtnM1YmDyfgQhIcfcKNhV15ITFEIWVsYHjlyjtniD_67z_pbToORkt6i8fn0bhTOfMze2gWFeCtAi0AX8E7kIcPpmpF0-0dZ8mbT4Mc7aGHun5inp_g-)
 
 2\. Заполните примеры ответов для режима “Точное совпадение” и интервал значений для режима “Диапазон”.
 
-![](https://lh5.googleusercontent.com/VnTvQCjrGXwBhWywDuGrzIZBN0yHY\_eKRMa5khoLZ-7gxlT5Pa97R\_VNlQpk\_xi2JTey6nNuLwcmY6-jLGxcCHzLFLPuxLFkiaLzUh31twoWmwGQgN3G1C-3ANb-11bgHPpnnbMe)
+![](https://lh5.googleusercontent.com/VnTvQCjrGXwBhWywDuGrzIZBN0yHY_eKRMa5khoLZ-7gxlT5Pa97R_VNlQpk_xi2JTey6nNuLwcmY6-jLGxcCHzLFLPuxLFkiaLzUh31twoWmwGQgN3G1C-3ANb-11bgHPpnnbMe)
 
 Дата публикации: 15.04.2022
